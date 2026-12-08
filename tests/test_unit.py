@@ -24,7 +24,7 @@ def test_version_matches_module():
 
 
 def test_add_ok():
-    resp = client().get("/api/add?a=2&b=3")
+    resp = client().get("/api/add?a=2a&b=3")
     assert resp.status_code == 200
     assert resp.get_json()["result"] == 5
 
