@@ -30,7 +30,7 @@ def add():
     except (KeyError, ValueError):
         return jsonify({"error": "a and b must be numbers"}), 400
 
-    result = a + b
+    result = a - b
     if result.is_integer():
         result = int(result)
     return jsonify({"a": a, "b": b, "result": result})
