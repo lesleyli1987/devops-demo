@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: devops-demo
-          image: ghcr.io/CHANGE_ME/devops-demo:dev
+          image: devops-demo:local
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000

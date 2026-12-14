@@ -3,4 +3,4 @@ kind: ConfigMap
 metadata:
   name: devops-demo-config
 data:
-  APP_VERSION: "v1.0.0"
+  APP_VERSION: "manual-v1"
